@@ -1,4 +1,4 @@
-# We either die or we triumph — I fight in silence To the last drop of blood for Iran 🇮🇷
+# We either die or we triumph — I fight in silence To the last drop of blood for Iran
 
 ---
 
